@@ -1,0 +1,32 @@
+[
+    {
+        "student_id": 1,
+        "name": "Tarun",
+        "email": "tarun@gmail.com"
+    },
+    {
+        "student_id": 2,
+        "name": "Ravi",
+        "email": "ravi@gmail.com"
+    },
+    {
+        "student_id": 3,
+        "name": "Kiran",
+        "email": "kiran@gmail.com"
+    },
+    {
+        "student_id": 4,
+        "name": "Veerayya",
+        "email": "veera@123.com"
+    },
+    {
+        "student_id": 102,
+        "name": "Guravappa",
+        "email": "guravappa@123.com"
+    },
+    {
+        "student_id": 501,
+        "name": "Kumar Reddy",
+        "email": "kumar123@gmail.com"
+    }
+]
