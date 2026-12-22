@@ -12,7 +12,8 @@ DATABASE_URL = URL.create(
     password=os.environ["DB_PASSWORD"],
     host=os.environ["DB_HOST"],
     port=int(os.environ["DB_PORT"]),
-    database=os.environ["DB_NAME"]
+    database=os.environ["DB_NAME"],
+    query={"sslmode": "require"}
 )
 
 engine = create_engine(DATABASE_URL)
